@@ -53,12 +53,13 @@ every other script reads stored labels only.
 | Table XIX (E7, deployed index) | `work/e7s50/app59.py`, `work/corpus59/e7_bm25.py`, `r5_ceiling.py` | `app59_e7_questions_150.log`, `app59_e7_questions_scholar50.log`, `e7_bm25.txt`, `r5_ceiling.txt` |
 | E7 abstention threshold (development queries) | `code/scripts/freeze_e7.py` | `frozen/freeze_e7_dev_dev.txt` |
 | Table XX (E7 by label source) | `work/corpus59/labelsrc59.py` | `ls150_all.log`, `ls150_testonly.log` |
+| Table (run-to-run variation, Section VI-C) | `work/rerun/sol/sol_cascade.py run1\|run2`, `compare.py`; `work/rerun/gemini_high/gemini_cascade.py run1\|run2`, `compare.py` | `work/rerun/*/compare.txt` (run1 reproduces the first-run files exactly) |
 | Decoding time | `work/corpus59/time_decode.py` | `time_decode.txt` |
 | Nemotron 3 Ultra pilot | `work/nemotron/send_nemotron.py` (*API*), `pilot_score.py` | `pilot_video_01.txt`, `pilot_video_01_answered55.txt` |
 | Hybrid + cross-encoder reranker (BGE-reranker-v2-m3) | `work/corpus59/e7_rerank.py` | `e7_rerank.txt` |
 
 How the labels were produced: `work/new4e2/send_llms.py`, `send_sol.py`, `send_gemini_low.py` (*API*, whole-lecture
-labels), `teacher_new.py` (*API*, discourse cue), `feats_new.py` (features), `allsys.py` (cascade on all 59 lectures;
+labels; second runs: `work/rerun/sol/send_sol_run2.py`, `work/rerun/gemini_high/send_gemini_run2.py`), `teacher_new.py` (*API*, discourse cue), `feats_new.py` (features), `allsys.py` (cascade on all 59 lectures;
 writes `all59_*.csv/.txt`).
 
 ## Not yet scripted here

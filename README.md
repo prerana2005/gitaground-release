@@ -54,6 +54,9 @@ Code: MIT (`LICENSE`). Labels and data: CC BY-NC 4.0 (`LICENSE-DATA`).
 - **v1.2.0**: `paper_tables/` with the 59-lecture labels (Gemini 3.1 Pro low and high, GPT-6.1 Sol, GitaGround-3L,
   discourse cue, gpt-5-mini), features, scripts and outputs for every table of the paper; speaker names for the two
   original courses; ASR model for every lecture; updated datasheet and citation files.
+- **v1.2.1 (30 Nov 2026)**: second runs of GPT-6.1 Sol (high) and Gemini 3.1 Pro (high) on all 59 lectures, with the
+  same prompts and settings (`paper_tables/llm_frontier/*_run2/`, `paper_tables/work/rerun/`; run-to-run table of the
+  paper); `reconstruct/README.md` now documents fingerprint alignment for transcripts that differ from ours.
 
 ## Notes for users
 

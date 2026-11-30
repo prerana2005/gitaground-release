@@ -1,0 +1,24 @@
+{
+ "model": "gpt-6.1-sol",
+ "api": "responses",
+ "effort": "high",
+ "status": "completed",
+ "incomplete": null,
+ "usage": {
+  "input_tokens": 17629,
+  "input_tokens_details": {
+   "cache_write_tokens": 17626,
+   "cached_tokens": 0,
+   "cache_write_tokens_details": {
+    "ttl_12h_tokens": 0,
+    "ttl_30m_tokens": 17626
+   }
+  },
+  "output_tokens": 958,
+  "output_tokens_details": {
+   "reasoning_tokens": 837
+  },
+  "total_tokens": 18587
+ },
+ "seconds": 18.9
+}

@@ -1,0 +1,32 @@
+{
+ "model": "gemini-3.1-pro-preview",
+ "model_version": "gemini-3.1-pro-preview",
+ "api": "gemini v1beta generateContent (REST)",
+ "thinking_level": "high",
+ "max_output_tokens": 65536,
+ "finish_reason": [
+  "STOP"
+ ],
+ "prompt_feedback": null,
+ "usage": {
+  "promptTokenCount": 17742,
+  "candidatesTokenCount": 209,
+  "totalTokenCount": 23062,
+  "cachedContentTokenCount": 12272,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 17742
+   }
+  ],
+  "cacheTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 12272
+   }
+  ],
+  "thoughtsTokenCount": 5111,
+  "serviceTier": "standard"
+ },
+ "seconds": 152.6
+}

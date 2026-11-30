@@ -1,0 +1,64 @@
+group                              lect  pass  same label   Sol r1 Sol r2   diff    3L r1  3L r2   diff 3L r2 veto   dig.w/verse r1 r2
+All 50 test                          50  2209       96.4%    0.857  0.858 +0.001    0.862  0.858 -0.004      0.861     297 292 of 749
+  Kannada test                       32   472       96.4%    0.932  0.935 +0.002    0.934  0.936 +0.002      0.936       7   6 of 27
+  English test                       18  1737       96.4%    0.824  0.824 +0.000    0.829  0.824 -0.005      0.827     290 286 of 722
+Tuning Kannada                        6    82       98.8%    0.921  0.926 +0.005    0.921  0.926 +0.005      0.926       0   0 of 1
+Tuning English                        3   292       95.2%    0.883  0.905 +0.022    0.876  0.905 +0.029      0.892      26  25 of 119
+E2 Kannada test                      23   340       96.2%    0.934  0.933 -0.001    0.934  0.933 -0.001      0.933       7   6 of 23
+E2 English test                       7   676       98.2%    0.792  0.797 +0.005    0.781  0.797 +0.016      0.782      96  90 of 336
+E3 new Kannada                        9   132       97.0%    0.929  0.939 +0.010    0.934  0.945 +0.010      0.945       0   0 of 4
+E3 new English                        3   362       94.8%    0.910  0.921 +0.011    0.896  0.921 +0.024      0.901      10  11 of 16
+New 4 Chinmaya English                4   299       96.0%    0.856  0.844 -0.012    0.860  0.844 -0.016      0.850      71  71 of 74
+New E2 English (video_11-14)          4   400       95.2%    0.626  0.614 -0.012    0.689  0.614 -0.074      0.678     113 114 of 296
+
+per test lecture: Sol F1 run1 / run2, passages with a different label
+  gita-2nd_video              1.000  1.000 +0.000     0 of 13
+  gita-3rd_video              0.857  0.857 +0.000     0 of 14
+  gita-5th_video              0.884  0.884 +0.000     0 of 19
+  gita-6th_video              1.000  0.952 -0.048     1 of 21
+  kannada_08                  0.909  0.867 -0.042     2 of 12
+  kannada_09                  0.941  0.865 -0.076     3 of 15
+  kannada_11                  0.919  0.919 +0.000     0 of 16
+  kannada_12                  0.971  0.971 +0.000     0 of 16
+  kannada_14                  0.895  0.944 +0.050     2 of 14
+  kannada_15                  0.933  0.933 +0.000     0 of 20
+  kannada_17                  0.933  0.933 +0.000     0 of 14
+  kannada_18                  1.000  1.000 +0.000     0 of 13
+  kannada_19                  0.923  0.923 +0.000     0 of 18
+  kannada_20                  0.970  0.970 +0.000     0 of 15
+  kannada_21                  0.828  0.839 +0.011     2 of 13
+  kannada_22                  0.966  0.966 +0.000     0 of 14
+  kannada_23                  0.865  0.889 +0.024     1 of 17
+  kannada_24                  0.929  0.963 +0.034     1 of 12
+  kannada_25                  0.938  0.938 +0.000     0 of 14
+  kannada_26                  0.974  1.000 +0.026     1 of 12
+  kannada_27                  0.970  0.970 +0.000     0 of 14
+  kannada_28                  0.968  0.968 +0.000     0 of 11
+  kannada_29                  0.938  0.938 +0.000     0 of 13
+  video_02                    0.724  0.724 +0.000     0 of 82
+  video_03                    0.778  0.800 +0.022     3 of 87
+  video_05                    0.791  0.803 +0.012     2 of 103
+  video_06                    0.945  0.945 +0.000     2 of 104
+  video_08                    0.605  0.593 -0.012     1 of 96
+  video_09                    0.795  0.789 -0.005     2 of 102
+  video_10                    0.889  0.901 +0.013     2 of 102
+  kn_brahmanyachar_day02b     0.905  0.924 +0.019     3 of 44
+  kn_sumith_day01             0.875  0.875 +0.000     0 of 9
+  kn_sumith_day02             0.917  0.917 +0.000     0 of 10
+  kn_sumith_day03             1.000  1.000 +0.000     0 of 12
+  kn_sumith_day04             0.903  0.903 +0.000     0 of 12
+  kn_sumith_day05             0.941  0.960 +0.019     1 of 15
+  kn_sumith_day06             1.000  1.000 +0.000     0 of 8
+  kn_sumith_day07             1.000  1.000 +0.000     0 of 11
+  kn_sumith_day08             0.917  0.917 +0.000     0 of 11
+  en_chinmaya_day03           0.912  0.912 +0.000     2 of 71
+  en_chinmaya_day04           0.914  0.933 +0.020     3 of 76
+  en_iskcon                   0.908  0.919 +0.011    14 of 215
+  en_chinmaya_day06           0.833  0.810 -0.023     2 of 67
+  en_chinmaya_day07           0.841  0.828 -0.013     3 of 80
+  en_chinmaya_day08           0.868  0.851 -0.017     5 of 66
+  en_chinmaya_day09           0.879  0.879 +0.000     2 of 86
+  video_11                    0.574  0.569 -0.005     1 of 97
+  video_12                    0.800  0.839 +0.039     8 of 113
+  video_13                    0.657  0.629 -0.028     3 of 91
+  video_14                    0.538  0.515 -0.022     7 of 99
